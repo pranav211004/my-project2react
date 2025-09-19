@@ -1,0 +1,35 @@
+.app-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 15px;
+  border: 2px solid #333;
+  border-radius: 6px;
+}
+
+.search-input,
+.add-book-form input {
+  padding: 8px;
+  margin: 5px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+.add-book-form button,
+.book-item button {
+  margin-left: 10px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.book-list {
+  margin-top: 15px;
+}
+
+.book-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
